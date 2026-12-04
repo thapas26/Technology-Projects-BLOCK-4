@@ -29,7 +29,7 @@ List primary and secondary stakeholders and their interests.
 ## 3) Issues Identified
 - **Legal** (e.g., data protection, discrimination, safety, IP):In a legal way, there is a issue with the data protection by providing the private audio to police.  
   - 
-- **Ethical** (e.g., fairness, autonomy, accountability, transparency): From ethical way there is no any issue as the police should need the data to catch the hiest. 
+- **Ethical** (e.g., fairness, autonomy, accountability, transparency): From ethical way there is no any issue as the police should need the data to catch the hiest. [1]
   - 
 - **Social** (e.g., societal impact, accessibility, digital divide, public trust):  There will be a social issue as the other customers may feel scared to use the device as they provided it to the police.
   - 
@@ -79,5 +79,6 @@ Each bullet should name the issue and the action, with brief justification.
 
 ---
 
-### References
-(ACM/IEEE)
+### Reference
+[1] IEEE, “IEEE Code of Ethics | IEEE,” Ieee.org, 2020. https://www.ieee.org/about/corporate/governance/p7-8 (accessed Dec. 04, 2026).
+
