@@ -1,3 +1,8 @@
+[Group  Roles.pptx](https://github.com/user-attachments/files/35881328/Group.Roles.pptx)
+[Group  Roles.pptx](https://github.com/user-attachments/files/35881283/Group.Roles.pptx)
+[Group  Roles.pptx](https://github.com/user-attachments/files/35881280/Group.Roles.pptx)
+[Group  Roles.pptx](https://github.com/user-attachments/files/35881270/Group.Roles.pptx)
+[Group  Roles.pptx](https://github.com/user-attachments/files/35881264/Group.Roles.pptx)
 # Group Report — Industry Case Analysis
 
 > Fill in every section. Be precise, cite where relevant, and keep it concise.
