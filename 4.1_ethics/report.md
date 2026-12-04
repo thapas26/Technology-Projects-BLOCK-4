@@ -5,9 +5,9 @@
 ## 0) Group & Roles
 - Group members: `Shishir Thapa`, `Ashish Ghimire`, `Arpan Bhandari`
 - Roles (first half → second half):  
-  - Research Lead: `Shshir Thapa_` → `Shishir Thapa`  
-  - Discussion Lead: `Name` → `Name`  
-  - Scribe & Synthesiser: `Name` → `Name`
+  - Research Lead: `Shishir Thapa_` → `Shishir Thapa`  
+  - Discussion Lead: `Ashish Ghimire` → `Ashish Ghimire`  
+  - Scribe & Synthesiser: `Arpan Bhandari` → `Bhandari`
 
 ## 1) Case Summary (≤150 words)
 - **Case title:** `CASE-X`
