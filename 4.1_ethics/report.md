@@ -18,22 +18,22 @@
 
 ## 2) Stakeholders
 List primary and secondary stakeholders and their interests.
-- **Primary:** 
-- **Secondary:** 
+- **Primary:*Customer* 
+- **Secondary:*Police* 
 
 ## 3) Issues Identified
-- **Legal** (e.g., data protection, discrimination, safety, IP):  
+- **Legal** (e.g., data protection, discrimination, safety, IP):In a legal way, there is a issue with the data protection by providing the private audio to police.  
   - 
-- **Ethical** (e.g., fairness, autonomy, accountability, transparency):  
+- **Ethical** (e.g., fairness, autonomy, accountability, transparency): From ethical way there is no any issue as the police should need the data to catch the hiest. 
   - 
-- **Social** (e.g., societal impact, accessibility, digital divide, public trust):  
+- **Social** (e.g., societal impact, accessibility, digital divide, public trust):  There will be a social issue as the other customers may feel scared to use the device as they provided it to the police.
   - 
 
 ## 4) Evidence from Sources
 > Add brief notes + links. Prefer reputable sources (laws/regulations, ACM/IEEE codes, regulators, case law, academic articles, credible news).
-- **Laws/Regulation:**  
+- **Laws/Regulation:**  According to the laws, it is legal to use the audio.
   - 
-- **Professional codes (ACM/IEEE):**  
+- **Professional codes (ACM/IEEE):*2. to improve the understanding by individuals and society of the capabilities and societal implications of conventional and emerging technologies, including intelligent systems;*  
   - 
 - **Similar cases / precedents:**  
   - 
@@ -47,24 +47,30 @@ Address:
 - Short- and long-term social consequences?
 
 **Your analysis (8–12 bullet points):**
-- 
-- 
+- I think comapany should give the audio only included with the case.
+- Private audio should not be provided.
+- Both police and company should co operate.
+- Audio should be provided in the company for some investigation and police should solve it over there.
+- The case should be confidential.
 
 ## 6) Recommendation (4–6 bullets)
 Each bullet should name the issue and the action, with brief justification.
 
-- **R1 —** 
-- **R2 —** 
-- **R3 —** 
-- **R4 —** 
+- **R1 —** The robbery case should be solved if possible with the help of audio but company staff should provide only the audio of the day the burglary happened.
+- **R2 —** The case should be between police, customer, and the company to avoid any social hampers.
+- **R3 —** The company is not fully co operating the police so, police should bring the certificate by authorized stamp to make them convince. 
+- **R4 —** The decision should be respected by both the party's without having any trouble to the customer.
 - *(optional)* **R5 —** 
 - *(optional)* **R6 —** 
 
 ## 7) Implementation Notes (optional, ≤120 words)
 - Risks, mitigations, and any monitoring/assurance you propose.
-
+- There is a risk of data breach and privacy.
+- They should solve the case following the rule of confdentiality.  
+- The case should be solved in the company's of police's private room to escape any societal untrust. 
 ## 8) Team Reflection (≤120 words)
 - What worked in collaboration and where you’d improve.
+- It worked out in the favor of both the party's. I would improve by solving the case in a proper safe and private way protecting the data and solving the case to help in both the way. 
 
 ---
 
