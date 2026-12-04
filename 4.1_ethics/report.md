@@ -3,14 +3,7 @@
 > Fill in every section. Be precise, cite where relevant, and keep it concise.
 
 ## 0) Group & Roles
-- Group members: `Name A`, `Name B`, `Name C`
-- Roles (first half → second half):  
-  - Research Lead: `Name` → `Name`  
-  - Discussion Lead: `Name` → `Name`  
-  - Scribe & Synthesiser: `Name` → `Name`
-
-## 1) Case Summary (≤150 words)
-- **Case title:** `CASE-X`
+- Group members: `Shishir Thapa`, `Ashish Ghimire, and Arpan Bhandari.
 - **One-sentence summary:**  
 - **Key context & facts (bullet points):**
   - 
