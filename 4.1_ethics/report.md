@@ -10,7 +10,7 @@
   - Scribe & Synthesiser: `Shishir Thapa ` → `Shishir Thapa`
 
 ## 1) Case Summary (≤150 words)
-- **Case title:*Burlgary issue in the town* ``
+- **Case title:*Burglary issue in the town* ``
 - **One-sentence summary:*There was a issue regarding burlgary and police wants to access the audio data from the company but they are concerned about the customers family privacy.*  
 - **Key context & facts (bullet points):**
   - 
