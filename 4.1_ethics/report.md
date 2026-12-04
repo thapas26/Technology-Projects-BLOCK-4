@@ -3,9 +3,9 @@
 > Fill in every section. Be precise, cite where relevant, and keep it concise.
 
 ## 0) Group & Roles
-- Group members: `Name A`, `Name B`, `Name C`
+- Group members: `Shishir Thapa`, `Ashish Ghimire`, `Arpan Bhandari`
 - Roles (first half → second half):  
-  - Research Lead: `Name` → `Name`  
+  - Research Lead: `Shshir Thapa_` → `Shishir Thapa`  
   - Discussion Lead: `Name` → `Name`  
   - Scribe & Synthesiser: `Name` → `Name`
 
