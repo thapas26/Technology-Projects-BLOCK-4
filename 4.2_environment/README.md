@@ -12,6 +12,7 @@ First, choose:
 ---
 
 ## 1) Executive summary (≈150 words)
+<img width="641" height="724" alt="image" src="https://github.com/user-attachments/assets/ad2226d9-d2da-4a44-857b-d5925aa17eea" />
 
 
 ---
