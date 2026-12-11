@@ -12,9 +12,10 @@ First, choose:
 ---
 
 ## 1) Executive summary (≈150 words)
-*Give one‑sentence findings for (a) the data‑centre operator or (b) the digital platform. State the single most impactful improvement you recommend to each, with one reason why it would help.*
+
 
 ---
+Social media such as Instagram now have an immense reach and influence many people's lifestyles in a variety of ways. Many digital creators on Instagram use the platform to inspire their followers to live an environmentally conscious life. In today's throwaway society, Anke Schmidt, lecturer and author, has set herself the goal with her Instagram account Wasteless Hero of raising awareness of the waste of resources and showing ways in which we can reduce our ecological footprint. To this end, Anke Schmidt shares pictures and videos with creative and practical tips on how we can make our everyday lives more sustainable. Environmentally friendly choices are also important in family life. Lea, a mother of three, runs the Family sustainability account, where she presents practical tips and creative ideas for environmentally friendly choices in family life. From toy recycling and DIY projects for children to sustainable recipes for the whole family, the account offers a wealth of ideas on how to make a positive contribution to sustainability as a family. By this way we can improve the impact of this platform against the environment. [1]
 
 ## 2) Case A — Data‑centre operator: <Operator name>
 
@@ -53,10 +54,8 @@ First, choose:
 
 ## References (numbered list with links)
 *List every source you cited, as a numbered list. Use direct links to official reports or reputable analyses. Example:*  
-1. *Organisation/Report title (Year).* [Link](https://example.org)  
-2. *Provider tool or dashboard doc.* [Link](https://example.org)
+1. N. Riaz-Ahmed, “Sustainability 2.0: How Instagram accounts raise ecological awareness,” Steinbeis Papier Blog, Aug. 22, 2023. [Online]. Available: https://blog.stp.de/en/sustainability-20-how-instagram-accounts-raise-ecological-awareness. [Accessed: Dec. 11, 2026].
 
-> **Tips**: Prefer recent operator/platform sustainability reports; electricity‑sector analyses (e.g., IEA/EIA); major cloud carbon‑tool docs (AWS CCFT / Google Carbon Footprint / Azure Carbon Optimisation). Match each number to an inline citation in the text like this: `[1]`.
 
 ---
 
