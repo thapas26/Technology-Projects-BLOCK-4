@@ -100,7 +100,7 @@ supports surrounding communities and grids.
 RACHEL PETERSON
 BLAIR SWEDEE"[2]
 ### 3.2 Operational realities & carbon‑aware opportunities (≈1 paragraph)
-*Identify the dominant workloads (e.g., video streaming vs. AI inference) and describe **one** realistic way to reduce LB emissions **without harming user experience** (e.g., time‑shifting non‑urgent batch work, region choice for background analytics, demand‑shaping during dirty hours). Cite at least one supporting source.*
+The dominant workloads in large data centres are generally video streaming, cloud services, web applications, social media, and AI processing (training and inference). Video streaming and other online services generate continuous, user-driven demand, while AI inference processes requests in real time. AI model training and background analytics are more flexible because they do not usually require immediate responses. ENTSO-E (2026) identifies web services, content delivery networks, video streaming, and AI as significant data-centre workloads. [3]
 
 ### 3.3 Water awareness (3–5 sentences)
 *If the platform operates first‑party data centres (or relies heavily on hyperscalers in water‑stressed regions), note potential WUE/peak‑day implications. If no data is available, state that and explain what should be reported.*
@@ -117,7 +117,7 @@ BLAIR SWEDEE"[2]
 *List every source you cited, as a numbered list. Use direct links to official reports or reputable analyses. Example:*  
 1. N. Riaz-Ahmed, “Sustainability 2.0: How Instagram accounts raise ecological awareness,” Steinbeis Papier Blog, Aug. 22, 2023. [Online]. Available: https://blog.stp.de/en/sustainability-20-how-instagram-accounts-raise-ecological-awareness. [Accessed: Dec. 11, 2026].
 2. Meta Platforms, Inc., 2026 Sustainability Report. [Online]. Available: https://sustainability.atmeta.com/wp-content/uploads/2026/08/Meta-2026-Sustainability-Report.pdf. [Accessed: Dec. 11, 2026].
-
+3. ENTSO-E, Data Centres and the Power System: Expected Trends, Challenges, and Opportunities. May 2026. [Online]. Available: https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/Reports/2026/FINAL_ENTSO-E_Data_Centres_260430.pdf
 
 ---
 
