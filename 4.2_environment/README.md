@@ -12,7 +12,7 @@ First, choose:
 ---
 
 ## 1) Executive summary (≈150 words)
-<img width="641" height="724" alt="image" src="https://github.com/user-attachments/assets/ad2226d9-d2da-4a44-857b-d5925aa17eea" />
+<img width="625" height="323" alt="image" src="https://github.com/user-attachments/assets/e5eace98-e1e6-4611-bd23-4f3b31456411" />
 
 
 ---
@@ -37,6 +37,8 @@ Social media such as Instagram now have an immense reach and influence many peop
 ## 3) Case B — Digital platform: <Platform name>
 
 ### 3.1 What’s public (policies, metrics)
+<img width="706" height="414" alt="image" src="https://github.com/user-attachments/assets/cb1a8836-2cde-485f-89eb-33f509575be0" />
+
 INSTAGRAM "our data centers use while investing in local jobs and 
 infrastructure, workforce development, and education 
 initiatives designed to benefit the broader community. 
@@ -104,6 +106,17 @@ BLAIR SWEDEE"[2]
 The dominant workloads in large data centres are generally video streaming, cloud services, web applications, social media, and AI processing (training and inference). Video streaming and other online services generate continuous, user-driven demand, while AI inference processes requests in real time. AI model training and background analytics are more flexible because they do not usually require immediate responses. ENTSO-E (2026) identifies web services, content delivery networks, video streaming, and AI as significant data-centre workloads. [3]
 
 ### 3.3 Water awareness (3–5 sentences)
+<img width="864" height="672" alt="image" src="https://github.com/user-attachments/assets/84ac2661-4fba-409e-b88e-f1233850244f" />
+
+<img width="702" height="403" alt="image" src="https://github.com/user-attachments/assets/4fb77bdb-3aaf-427d-b211-50d1f4e0d23c" />
+
+<img width="647" height="376" alt="image" src="https://github.com/user-attachments/assets/89431084-3612-4b85-a107-8db6c8e02c33" />
+
+
+<img width="916" height="502" alt="image" src="https://github.com/user-attachments/assets/9163738d-1627-4278-b169-ee69c09dbc9a" />
+
+
+
 Water usage and WUE implications
 Meta operates its own data centres, meaning that water consumption for cooling and other operational activities is an important environmental consideration. This is particularly relevant for facilities located in water-stressed regions, where increased demand during hot weather can put additional pressure on local water supplies.
 
@@ -120,8 +133,14 @@ What should be reported: Meta should ideally disclose:
 Overall, although Meta demonstrates improvements in water efficiency, reporting more detailed location-specific and peak-day water data would provide a clearer understanding of its environmental impact and the pressure its data centres may place on water-stressed communities.[4]
 
 ## 4) Two concrete recommendations (≈150–200 words total)
-- **For the operator**: AWS should expand its region-level location-based (LB) emissions reporting in 2026, allowing customers to identify the carbon intensity of electricity used in each data centre region and make more informed workload-placement decisions. It should also publish monthly and peak-day WUE figures for individual regions, particularly those experiencing high water stress, and accelerate the use of recycled water and water-efficient cooling technologies. These actions are feasible because AWS already reports regional WUE and achieved a global WUE of 0.12 L/kWh in 2025. [5]
-- **For the platform**: In 2026, Instagram should introduce carbon-aware scheduling for non-urgent background workloads, such as AI model training, content analytics and data backups, shifting them to times or data centre regions with lower electricity carbon intensity. Real-time activities, including Instagram Reels, Stories, uploads and AI-powered recommendations, should remain unaffected to maintain user experience. Meta should also expand transparency by publishing more granular region-level location-based emissions and electricity consumption data, helping users understand the environmental impact of Instagram's growing digital infrastructure.[6] [7]. 
+- **For the operator**:<img width="716" height="510" alt="image" src="https://github.com/user-attachments/assets/fa0077af-319a-4dc5-bd84-9b46cbd9cb8e" />
+
+-
+- AWS should expand its region-level location-based (LB) emissions reporting in 2026, allowing customers to identify the carbon intensity of electricity used in each data centre region and make more informed workload-placement decisions. It should also publish monthly and peak-day WUE figures for individual regions, particularly those experiencing high water stress, and accelerate the use of recycled water and water-efficient cooling technologies. These actions are feasible because AWS already reports regional WUE and achieved a global WUE of 0.12 L/kWh in 2025. [5]
+- **For the platform**:
+-<img width="498" height="271" alt="image" src="https://github.com/user-attachments/assets/6dd365fd-ed33-4299-a629-72a9379585e3" />
+
+-   In 2026, Instagram should introduce carbon-aware scheduling for non-urgent background workloads, such as AI model training, content analytics and data backups, shifting them to times or data centre regions with lower electricity carbon intensity. Real-time activities, including Instagram Reels, Stories, uploads and AI-powered recommendations, should remain unaffected to maintain user experience. Meta should also expand transparency by publishing more granular region-level location-based emissions and electricity consumption data, helping users understand the environmental impact of Instagram's growing digital infrastructure.[6] [7]. 
 ## References (numbered list with links)
 *List every source you cited, as a numbered list. Use direct links to official reports or reputable analyses. Example:*  
 1. N. Riaz-Ahmed, “Sustainability 2.0: How Instagram accounts raise ecological awareness,” Steinbeis Papier Blog, Aug. 22, 2023. [Online]. Available: https://blog.stp.de/en/sustainability-20-how-instagram-accounts-raise-ecological-awareness. [Accessed: Dec. 11, 2026].
