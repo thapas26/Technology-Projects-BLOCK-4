@@ -36,8 +36,69 @@ Social media such as Instagram now have an immense reach and influence many peop
 ## 3) Case B — Digital platform: <Platform name>
 
 ### 3.1 What’s public (policies, metrics)
-*Summarise what the platform or its parent company reports about energy/carbon (by scope where applicable) and any relevant targets or initiatives. Use concrete numbers where possible and cite.*
-
+INSTAGRAM "our data centers use while investing in local jobs and 
+infrastructure, workforce development, and education 
+initiatives designed to benefit the broader community. 
+It means working closely with local partners to broaden 
+access to the economic opportunities associated with 
+our operations, and investing directly through programs 
+and grants that support local priorities and help address 
+community needs. 
+That’s why in the US we recently launched the Future Is 
+for Everyone Fund, a $1 billion commitment to provide 
+direct support to each US data center community we 
+work in. We’re also proud to have launched America’s 
+Workforce Academy (AWA), a nationwide program that 
+helps participants gain the skills needed for infrastructure 
+careers while providing a direct pathway to employment 
+after they graduate. 
+Supporting our data center communities is about 
+more than mitigating impacts. It’s about helping create 
+lasting economic opportunity and ensuring the benefits 
+of infrastructure investment extend well beyond the 
+boundaries of our campuses.
+Our Path Forward on Climate Action
+At the beginning of the decade, we set our ambitious 
+goals: to achieve net zero emissions across our value 
+chain and to become water positive in 2030. Our long
+term ambitions haven’t changed, but our operating 
+environment has. 
+When we set our net zero emissions goal, we anticipated 
+steady growth, falling clean energy costs, and changes 
+in the broader system that would enable progress at 
+the pace we envisioned. The reality has been far more 
+complex. Demand for AI infrastructure has grown faster 
+than almost anyone projected, arriving on a timeline 
+measured in quarters rather than decades, and meeting  
+it has meant building at a pace and scale the industry  
+has never attempted. 
+At the same time, while we’ve continued to help  
+drive deployment of clean energy and other  
+low-carbon solutions, progress hasn’t kept pace with 
+the extraordinary growth in infrastructure demand. 
+Interconnection queues run years long, permitting 
+timelines have not meaningfully shortened, transmission 
+buildout lags demand, and supply chains for low-carbon 
+fuels, materials, and hardware are still maturing.
+Transforming these systems will take time and 
+collective effort, which is why we are doing two things 
+at once: continuing to invest, innovate, and partner 
+at pace, and evolving our pathway to net zero. We are 
+re-evaluating our timelines, sequencing, and interim 
+milestones — including the 2030 timeframe for our net 
+zero emissions goal and our near-term intensity targets 
+— so our approach reflects current operating realities 
+while keeping progress transparent year over year. 
+We will share where this work lands. Please follow our 
+sustainability website↗ for updates.
+The path forward is complex, and the route may continue 
+to evolve, but the outcomes we are working toward 
+remain unchanged: to establish a long-term pathway 
+to net zero emissions, to restore more water than we 
+consume, and to build infrastructure in a way that 
+supports surrounding communities and grids.
+RACHEL PETERSON
+BLAIR SWEDEE"[2]
 ### 3.2 Operational realities & carbon‑aware opportunities (≈1 paragraph)
 *Identify the dominant workloads (e.g., video streaming vs. AI inference) and describe **one** realistic way to reduce LB emissions **without harming user experience** (e.g., time‑shifting non‑urgent batch work, region choice for background analytics, demand‑shaping during dirty hours). Cite at least one supporting source.*
 
@@ -55,6 +116,7 @@ Social media such as Instagram now have an immense reach and influence many peop
 ## References (numbered list with links)
 *List every source you cited, as a numbered list. Use direct links to official reports or reputable analyses. Example:*  
 1. N. Riaz-Ahmed, “Sustainability 2.0: How Instagram accounts raise ecological awareness,” Steinbeis Papier Blog, Aug. 22, 2023. [Online]. Available: https://blog.stp.de/en/sustainability-20-how-instagram-accounts-raise-ecological-awareness. [Accessed: Dec. 11, 2026].
+2. Meta Platforms, Inc., 2026 Sustainability Report. [Online]. Available: https://sustainability.atmeta.com/wp-content/uploads/2026/08/Meta-2026-Sustainability-Report.pdf. [Accessed: Dec. 11, 2026].
 
 
 ---
