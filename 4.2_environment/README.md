@@ -119,28 +119,15 @@ What should be reported: Meta should ideally disclose:
 Overall, although Meta demonstrates improvements in water efficiency, reporting more detailed location-specific and peak-day water data would provide a clearer understanding of its environmental impact and the pressure its data centres may place on water-stressed communities.[4]
 
 ## 4) Two concrete recommendations (≈150–200 words total)
-- **For the operator**: *Write 2–4 sentences. Make it specific, feasible this year (e.g., expand region‑level LB transparency; heat‑reuse; publish WUE and peak‑day capacity; carbon‑aware job slots).*  
-- **For the platform**: *Write 2–4 sentences. Example themes: default carbon‑aware scheduling for non‑urgent tasks; nudge background jobs to low‑carbon regions; lightweight formats/bitrates at no QoE loss; publish more granular impact data.*
-
----
-
+- **For the operator**: AWS should expand its region-level location-based (LB) emissions reporting in 2026, allowing customers to identify the carbon intensity of electricity used in each data centre region and make more informed workload-placement decisions. It should also publish monthly and peak-day WUE figures for individual regions, particularly those experiencing high water stress, and accelerate the use of recycled water and water-efficient cooling technologies. These actions are feasible because AWS already reports regional WUE and achieved a global WUE of 0.12 L/kWh in 2025. [5]
+- **For the platform**: In 2026, Instagram should introduce carbon-aware scheduling for non-urgent background workloads, such as AI model training, content analytics and data backups, shifting them to times or data centre regions with lower electricity carbon intensity. Real-time activities, including Instagram Reels, Stories, uploads and AI-powered recommendations, should remain unaffected to maintain user experience. Meta should also expand transparency by publishing more granular region-level location-based emissions and electricity consumption data, helping users understand the environmental impact of Instagram's growing digital infrastructure.[6] [7]. 
 ## References (numbered list with links)
 *List every source you cited, as a numbered list. Use direct links to official reports or reputable analyses. Example:*  
 1. N. Riaz-Ahmed, “Sustainability 2.0: How Instagram accounts raise ecological awareness,” Steinbeis Papier Blog, Aug. 22, 2023. [Online]. Available: https://blog.stp.de/en/sustainability-20-how-instagram-accounts-raise-ecological-awareness. [Accessed: Dec. 11, 2026].
 2. Meta Platforms, Inc., 2026 Sustainability Report. [Online]. Available: https://sustainability.atmeta.com/wp-content/uploads/2026/08/Meta-2026-Sustainability-Report.pdf. [Accessed: Dec. 11, 2026].
 3. ENTSO-E, Data Centres and the Power System: Expected Trends, Challenges, and Opportunities. May 2026. [Online]. Available: https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/Reports/2026/FINAL_ENTSO-E_Data_Centres_260430.pdf
 4. Meta Platforms, Inc., 2026 Sustainability Report, 2026. [Online]. Available: https://sustainability.atmeta.com/wp-content/uploads/2026/08/Meta-2026-Sustainability-Report.pdf. [Accessed: Dec. 11, 2026].
----
-
-## Optional appendix (delete if unused)
-- **Figure A1**: *Intensity vs time for two regions with your recommended window highlighted.*
-- **Data extraction notes**: *Where you pulled numbers from (page/table), any assumptions.*
-- **Glossary (one‑liners)**: *LB, MB, WUE, Scope 1/2/3.*
-
----
-
-### Formatting hints (delete after drafting)
-- Use short paragraphs, bullets, and tables sparingly for clarity.
-- Keep units consistent (e.g., gCO₂/kWh; kgCO₂). If you compute anything, show the formula.
-- Prefer **location‑based** data for comparisons across regions/times; mention MB only to explain the accounting difference.
-- Avoid vague claims (e.g., “green”, “sustainable”) unless backed by a specific metric and citation.
+5. Amazon Web Services, “AWS Cloud Sustainability,” Amazon Sustainability. [Online]. Available: https://sustainability.aboutamazon.com/products-services/aws-cloud. [Accessed: Dec. 11, 2026].
+6. Meta Platforms, Inc., 2026 Sustainability Report, 2026. [Online]. Available: https://sustainability.atmeta.com/wp-content/uploads/2026/08/Meta-2026-Sustainability-Report.pdf.
+7. Meta Engineering, “RETINAS: Real-Time Infrastructure Accounting for Sustainability,” Aug. 26, 2024. [Online]. Available: https://engineering.fb.com/2024/08/26/data-infrastructure/retinas-real-time-infrastructure-accounting-for-sustainability.
+   
