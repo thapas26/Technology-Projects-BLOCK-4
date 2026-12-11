@@ -103,9 +103,20 @@ BLAIR SWEDEE"[2]
 The dominant workloads in large data centres are generally video streaming, cloud services, web applications, social media, and AI processing (training and inference). Video streaming and other online services generate continuous, user-driven demand, while AI inference processes requests in real time. AI model training and background analytics are more flexible because they do not usually require immediate responses. ENTSO-E (2026) identifies web services, content delivery networks, video streaming, and AI as significant data-centre workloads. [3]
 
 ### 3.3 Water awareness (3–5 sentences)
-*If the platform operates first‑party data centres (or relies heavily on hyperscalers in water‑stressed regions), note potential WUE/peak‑day implications. If no data is available, state that and explain what should be reported.*
+Water usage and WUE implications
+Meta operates its own data centres, meaning that water consumption for cooling and other operational activities is an important environmental consideration. This is particularly relevant for facilities located in water-stressed regions, where increased demand during hot weather can put additional pressure on local water supplies.
 
----
+According to Meta's 2026 Sustainability Report, its data centre Water Usage Effectiveness (WUE) improved to 0.14 L/kWh in 2025, representing a 26% improvement compared with 2024. However, Meta's total data centre water withdrawal increased to approximately 1,145 million US gallons in 2025, compared with 1,094 million gallons in 2024. Furthermore, approximately 386 million gallons were withdrawn from areas classified as having high or extremely high baseline water stress [1].
+
+Peak-day implications: During heatwaves and periods of drought, data centres may require additional cooling, potentially increasing water demand when local water resources are already under pressure. Annual WUE figures alone do not reveal these short-term pressures. Therefore, it is important to consider both average water efficiency and peak-day water consumption.
+
+What should be reported: Meta should ideally disclose:
+- Annual and peak-day WUE for individual data centre locations.
+- Monthly water withdrawal and consumption, particularly during summer and drought periods.
+- The percentage of water sourced from high- and extremely high-water-stress regions.
+- The proportion of cooling water obtained from recycled or reclaimed sources.
+- Local water availability and the impact of data centre operations on surrounding communities.
+Overall, although Meta demonstrates improvements in water efficiency, reporting more detailed location-specific and peak-day water data would provide a clearer understanding of its environmental impact and the pressure its data centres may place on water-stressed communities.[4]
 
 ## 4) Two concrete recommendations (≈150–200 words total)
 - **For the operator**: *Write 2–4 sentences. Make it specific, feasible this year (e.g., expand region‑level LB transparency; heat‑reuse; publish WUE and peak‑day capacity; carbon‑aware job slots).*  
@@ -118,7 +129,7 @@ The dominant workloads in large data centres are generally video streaming, clou
 1. N. Riaz-Ahmed, “Sustainability 2.0: How Instagram accounts raise ecological awareness,” Steinbeis Papier Blog, Aug. 22, 2023. [Online]. Available: https://blog.stp.de/en/sustainability-20-how-instagram-accounts-raise-ecological-awareness. [Accessed: Dec. 11, 2026].
 2. Meta Platforms, Inc., 2026 Sustainability Report. [Online]. Available: https://sustainability.atmeta.com/wp-content/uploads/2026/08/Meta-2026-Sustainability-Report.pdf. [Accessed: Dec. 11, 2026].
 3. ENTSO-E, Data Centres and the Power System: Expected Trends, Challenges, and Opportunities. May 2026. [Online]. Available: https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/Reports/2026/FINAL_ENTSO-E_Data_Centres_260430.pdf
-
+4. Meta Platforms, Inc., 2026 Sustainability Report, 2026. [Online]. Available: https://sustainability.atmeta.com/wp-content/uploads/2026/08/Meta-2026-Sustainability-Report.pdf. [Accessed: Dec. 11, 2026].
 ---
 
 ## Optional appendix (delete if unused)
