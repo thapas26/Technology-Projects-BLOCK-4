@@ -106,14 +106,13 @@ BLAIR SWEDEE"[2]
 The dominant workloads in large data centres are generally video streaming, cloud services, web applications, social media, and AI processing (training and inference). Video streaming and other online services generate continuous, user-driven demand, while AI inference processes requests in real time. AI model training and background analytics are more flexible because they do not usually require immediate responses. ENTSO-E (2026) identifies web services, content delivery networks, video streaming, and AI as significant data-centre workloads. [3]
 
 ### 3.3 Water awareness (3–5 sentences)
-<img width="864" height="672" alt="image" src="https://github.com/user-attachments/assets/84ac2661-4fba-409e-b88e-f1233850244f" />
-
-<img width="702" height="403" alt="image" src="https://github.com/user-attachments/assets/4fb77bdb-3aaf-427d-b211-50d1f4e0d23c" />
-
-<img width="647" height="376" alt="image" src="https://github.com/user-attachments/assets/89431084-3612-4b85-a107-8db6c8e02c33" />
-
-
-<img width="916" height="502" alt="image" src="https://github.com/user-attachments/assets/9163738d-1627-4278-b169-ee69c09dbc9a" />
+<table>
+  <tr>
+    <td><img width="864" height="672" alt="image" src="https://github.com/user-attachments/assets/84ac2661-4fba-409e-b88e-f1233850244f" /></td>
+    <td><img width="702" height="403" alt="image" src="https://github.com/user-attachments/assets/4fb77bdb-3aaf-427d-b211-50d1f4e0d23c" /></td>
+    <td><img width="647" height="376" alt="image" src="https://github.com/user-attachments/assets/89431084-3612-4b85-a107-8db6c8e02c33"></td>
+  </tr>
+</table>
 
 
 
